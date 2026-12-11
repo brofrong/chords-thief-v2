@@ -14,6 +14,8 @@ permissions:
 jobs:
   ci:
     runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ci-dummy # config validation needs a value; tests never call Telegram
     steps:
       - uses: actions/checkout@v5
       - uses: oven-sh/setup-bun@v2
